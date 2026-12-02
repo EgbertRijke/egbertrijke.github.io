@@ -22,14 +22,21 @@
   - Finite Sums and Products
   - Hemachandra's Counting Problem
   - Exercises
+- Notation for Numbers
+  - Some Remarks on the History of Written Numbers
+  - The Well-Ordering Principle of the Natural Numbers
+  - Euclidean Division
+  - The Representability Theorem
+  - Counting Subsets
+  - The Binomial Theorem
+  - Exercises
 - Counting
   - Hume's Principle
   - Equivalent Ways of Defining Bijections
   - Counting Bijections
-  - Counting Subsets
-  - The Binomial Theorem
   - The Inclusion–Exclusion Principle
   - The Stars-and-Bars Problem
+  - The Pigeonhole Principle
   - Exercises
 - The Integers
   - Cyclic Sets
@@ -37,13 +44,7 @@
   - A Structural Definition of the Integers
   - Constructing the Integers from the Natural Numbers
   - Integer Arithmetic
-  - Exercises
-- Notation for Numbers
-  - Some Remarks on the History of Written Numbers
-  - The Well-Ordering Principle of the Natural Numbers
-  - Euclidean Division
-  - The Representability Theorem
-  - Combinatorial Applications
+  - Variations of the Well-Ordering Principle for the Integers
   - Exercises
 - Divisibility
   - The Condition of Divisibility
