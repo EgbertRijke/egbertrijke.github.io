@@ -34,9 +34,9 @@
   - Hume's Principle
   - Equivalent Ways of Defining Bijections
   - Counting Bijections
+  - The Pigeonhole Principle
   - The Inclusion–Exclusion Principle
   - The Stars-and-Bars Problem
-  - The Pigeonhole Principle
   - Exercises
 - The Integers
   - Cyclic Sets
